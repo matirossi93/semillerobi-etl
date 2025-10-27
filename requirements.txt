@@ -1,0 +1,7 @@
+azure-functions
+pandas
+numpy
+sqlalchemy
+pyodbc
+azure-storage-blob
+openpyxl
